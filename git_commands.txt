@@ -1,0 +1,24 @@
+git status
+git status
+git add testing.py
+git status
+git rm --cached testing.py
+git status
+git add testing.py
+git status
+git commit -m "added testing files"
+git status
+rm testing.py
+git status
+git restore testing.py
+git status
+git add abhi.txt
+git status
+git commit -m "added abhi file to test"
+git status
+git remote set-url origin https://<PersonalAccessToken>/AbhishekValmiki/github-for-devops-workshop.git
+git remote -v
+git status
+git remote set-url origin https://<PersonalAccessToken>/AbhishekValmiki/github-for-devops-workshop.git
+git remote -v 
+git push origin main
