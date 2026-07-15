@@ -26,3 +26,5 @@ git push origin main
 This is new changes
 
 Made new changes
+
+git pull origin main
